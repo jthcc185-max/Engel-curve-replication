@@ -1,0 +1,24 @@
+# Keep respondent-level source data local
+/*.xlsx
+/*.xls
+/data/*
+!/data/README.md
+*.dta
+
+# Keep Stata logs and session files local
+*.log
+*.smcl
+*.stpr
+
+# Generated intermediate files and respondent-level audit output
+yinzhou_results/paper/
+yinzhou_results/estimated_coefficients.csv
+yinzhou_results/estimated_fit.csv
+yinzhou_results/figure2_raw.png
+yinzhou_results/figure2_stationary_points_raw.csv
+yinzhou_results/table2_total_discrepancies.csv
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+*~

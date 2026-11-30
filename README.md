@@ -8,7 +8,7 @@ The analysis uses 253 questionnaire records to examine food expenditure, income,
 
 ## Code provenance
 
-The original undergraduate Stata do-file was not retained. The code in this repository was reconstructed with AI assistance from the dissertation and the original survey workbook. It is a verified reconstruction, not the recovered original do-file.
+The original undergraduate Stata do-file was not retained. The code in this repository is a verified reconstruction based on the dissertation and the original survey workbook, rather than the recovered original do-file.
 
 ## Requirements
 

@@ -3,9 +3,9 @@
   Reconstructed replication code for Tianhao JIN's undergraduate dissertation.
   Stata 15.1+, built-in commands only. This single file reads the original XLSX.
 
-  Provenance: the original undergraduate do-file was not retained. This code was
-  reconstructed with AI assistance from the dissertation and source workbook;
-  it is not represented as the lost original code. See README.md for verification.
+  Provenance: the original undergraduate do-file was not retained. This is a
+  verified reconstruction based on the dissertation and source workbook, rather
+  than the recovered original code. See README.md for verification.
 
   Quick start: place this do-file and the original Excel workbook in the project
   root, change Stata's working directory to that folder, then run:
